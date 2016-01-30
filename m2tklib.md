@@ -2,9 +2,9 @@
 
 ## Install
 
-  * [License Information](license.md)
+  * [License Information](license)
   * [Download M2TKLIB](http://code.google.com/p/m2tklib/downloads/list)
-  * [Install Instructions](install.md) (AVR and Arduino)
+  * [Install Instructions](install) (AVR and Arduino)
 
 ## Tutorial/Code
 
