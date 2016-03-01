@@ -149,8 +149,9 @@ void m2_Init(m2_rom_void_p element, m2_es_fnptr es, m2_eh_fnptr eh, m2_gfx_fnptr
   * Notes
 
 Event source
-| m2\_es\_sdl     | Event source for the SDL library. | |
-|:----------------|:----------------------------------|:|
+
+| m2\_es\_sdl     | Event source for the SDL library. |   |
+|:----------------|:----------------------------------|:--|
 | m2\_es\_arduino | Event source for Arduino environment. One button per pin. | |
 | m2\_es\_arduino\_rotary\_encoder | `m2_es_arduino` with additional support for incremental rotary encoder ([Tutorial 9](t09.md)) | v1.09 |
 | m2\_es\_arduino\_serial | Reads input from Arduino Serial Monitor ([Tutorial 7](t07.md)) | |
@@ -174,6 +175,7 @@ External pin number can be assigned to:
 
 
 Event handler
+
 | Event Handler | Description | Supported Events |
 |:--------------|:------------|:-----------------|
 | m2\_eh\_2bs     | Two button handler | `M2_KEY_SELECT`, `M2_KEY_NEXT`, `M2_KEY_HOME`, `M2_KEY_HOME2` |
@@ -189,6 +191,7 @@ Quick keys `M2_KEY_Q1` ... `M2_KEY_Q4` are available with version 1.11.
 The `M2_KEY_SELECT2` key event is supported by all handlers. `M2_KEY_SELECT2` is mapped to `M2_KEY_SELECT` (`M2_KEY_SELECT2` is available with v1.11).
 
 Graphics handler
+
 | Handler        | Library  | Include | Focus | Highlight    | Font |  Description |
 |:---------------|:---------|:--------|:------|:-------------|:-----|:-------------|
 | m2\_gh\_dogm\_bf  | [Dogm-Lib](http://code.google.com/p/dogm128/) | `m2ghdogm.h` | Box   | Frame        | setFont | B/W Handler  |
