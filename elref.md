@@ -107,7 +107,7 @@ Options are documented and valid only for a specific element. However the same o
 Note: 't' defaults to 1 for `M2_BUTTON`, `M2_BUTTONPTR`, `M2_ROOT`, `M2_XBMBUTTON` and `M2_XBMROOT`.
 
 ## Forward Declaration
-In many cases it is sufficient that subsequent elements refer to previous elements. However sometimes it is required to refer to an element which is defined later. Typical examples include independent menus which refer to each other. Such an example is provided together with the change [ROOT](elref#ROOT) button.
+In many cases it is sufficient that subsequent elements refer to previous elements. However sometimes it is required to refer to an element which is defined later. Typical examples include independent menus which refer to each other. Such an example is provided together with the change [ROOT](elref#root) button.
 The syntax for this forward declaration is described below with every element.
 ## Null Element
 The Null element is a predefined element, which does nothing. Its name is
@@ -137,7 +137,7 @@ The reference part of this document usually does not provide complete examples. 
 
 ### Dogm128 Library
 
-This is the complete [U32NUM](elref#U32NUM) example for the Dogm128 library:
+This is the complete [U32NUM](elref#u32num) example for the Dogm128 library:
 
 ```
 #include "Dogm.h"
@@ -197,7 +197,7 @@ Result:
 
 ### Liquid Crystal
 
-This is the complete [U32NUM](elref#U32NUM) example for the Liquid Crystal library. Note, that there is an additional call to the graphic handler specific procedure `m2_SetLiquidCrystal()`.
+This is the complete [U32NUM](elref#u32num) example for the Liquid Crystal library. Note, that there is an additional call to the graphic handler specific procedure `m2_SetLiquidCrystal()`.
 
 ```
 #include "M2tk.h"
@@ -245,77 +245,77 @@ Result:
 ### Container Elements
 Elements, which include other elements.
 
-| [M2\_ALIGN](elref#ALIGN) | Align (e.g. center) sub-element |
+| [M2\_ALIGN](elref#align) | Align (e.g. center) sub-element |
 |:----------------------------|:--------------------------------|
-| [M2\_HLIST](elref#HLIST) | Horizontal list of elements     |
-| [M2\_GRIDLIST](elref#GRIDLIST) | Sub-elements are placed on a virtual grid |
-| [M2\_VLIST](elref#VLIST) | Vertical list of elements       |
-| [M2\_XYLIST](elref#XYLIST) | Sub-elements are placed at the specified x/y position |
+| [M2\_HLIST](elref#hlist) | Horizontal list of elements     |
+| [M2\_GRIDLIST](elref#gridlist) | Sub-elements are placed on a virtual grid |
+| [M2\_VLIST](elref#vlist) | Vertical list of elements       |
+| [M2\_XYLIST](elref#xylist) | Sub-elements are placed at the specified x/y position |
 
 ### Read-Only Elements
 
-| [M2\_BOX](elref#BOX) | Draw box, horizontal or vertical line |
+| [M2\_BOX](elref#box) | Draw box, horizontal or vertical line |
 |:------------------------|:--------------------------------------|
-| [M2\_INFO](elref#INFO) | Display long text string              |
-| [M2\_LABEL](elref#LABEL) | Display text string                   |
-| [M2\_LABELPTR](elref#LABELPTR) | Display text string                   |
-| [M2\_LABELFN](elref#LABELFN) | Display text string                   |
-| [M2\_LABELP](elref#LABELP) | Display text string                   |
-| [M2\_XBMLABELP](elref#XBMLABELP) | Display XBM bitmap                    |
-| [M2\_SPACE](elref#SPACE) | Add extra space on the dialog box     |
-| [M2\_SPACECB](elref#SPACECB) | Add extra space on the dialog box     |
+| [M2\_INFO](elref#info) | Display long text string              |
+| [M2\_LABEL](elref#label) | Display text string                   |
+| [M2\_LABELPTR](elref#labelptr) | Display text string                   |
+| [M2\_LABELFN](elref#labelfn) | Display text string                   |
+| [M2\_LABELP](elref#labelp) | Display text string                   |
+| [M2\_XBMLABELP](elref#xbmlabelp) | Display XBM bitmap                    |
+| [M2\_SPACE](elref#space) | Add extra space on the dialog box     |
+| [M2\_SPACECB](elref#spacecb) | Add extra space on the dialog box     |
 
 ### Numeric Input
 
-| [M2\_S8NUM](elref#S8NUM) | signed 8 bit value |
+| [M2\_S8NUM](elref#s8num) | signed 8 bit value |
 |:----------------------------|:-------------------|
-| [M2\_S8NUMFN](elref#S8NUMFN) | signed 8 bit value |
-| [M2\_U8NUM](elref#U8NUM) | unsigned 8 bit value |
-| [M2\_U8NUMFN](elref#U8NUMFN) | unsigned 8 bit value |
-| [M2\_U32NUM](elref#U32NUM) | unsigned 32 bit value |
-| [M2\_U32NUMFN](elref#U32NUMFN) | unsigned 32 bit value |
+| [M2\_S8NUMFN](elref#s8numfn) | signed 8 bit value |
+| [M2\_U8NUM](elref#u8num) | unsigned 8 bit value |
+| [M2\_U8NUMFN](elref#u8numfn) | unsigned 8 bit value |
+| [M2\_U32NUM](elref#u32num) | unsigned 32 bit value |
+| [M2\_U32NUMFN](elref#u32numfn) | unsigned 32 bit value |
 
 ### Other Input
 
-| [M2\_RADIO](elref#RADIO) | "radio" buttons |
+| [M2\_RADIO](elref#radio) | "radio" buttons |
 |:----------------------------|:----------------|
-| [M2\_COMBO](elref#COMBO) | one of many selection |
-| [M2\_COMBOPTR](elref#COMBOPTR) | one of many selection |
-| [M2\_COMBOFN](elref#COMBOFN) | one of many selection |
-| [M2\_TOGGLE](elref#TOGGLE) | on/off switch, toggle button|
+| [M2\_COMBO](elref#combo) | one of many selection |
+| [M2\_COMBOPTR](elref#comboptr) | one of many selection |
+| [M2\_COMBOFN](elref#combofn) | one of many selection |
+| [M2\_TOGGLE](elref#toggle) | on/off switch, toggle button|
 
 ### Text Input
 
-| [M2\_TEXT](elref#TEXT) | Text input |
+| [M2\_TEXT](elref#text) | Text input |
 |:--------------------------|:-----------|
 
 ### Menu Navigation
 
-| [M2\_ROOT](elref#ROOT) | Jump to other menus |
+| [M2\_ROOT](elref#root) | Jump to other menus |
 |:--------------------------|:--------------------|
-| [M2\_XBMROOTP](elref#XBMROOTP) | Jump to other menus, XBM bitmap |
-| [2LMENU](elref#2LMENU) | Menu table with expandable sub elements |
-| [X2LMENU](elref#X2LMENU) | Extended menu table with expandable sub elements |
+| [M2\_XBMROOTP](elref#xbmrootp) | Jump to other menus, XBM bitmap |
+| [2LMENU](elref#2lmenu) | Menu table with expandable sub elements |
+| [X2LMENU](elref#x2lmenu) | Extended menu table with expandable sub elements |
 
 ### User Function Call
 
-| [M2\_BUTTON](elref#BUTTON) | Selectable text, which calls a user defined procedure |
+| [M2\_BUTTON](elref#button) | Selectable text, which calls a user defined procedure |
 |:------------------------------|:------------------------------------------------------|
-| [M2\_XBMBUTTONP](elref#XBMBUTTONP) | Selectable XBM bitmap, which calls a user defined procedure |
-| [M2\_STRLIST](elref#STRLIST) | Selectable list of strings, which calls a user defined procedure |
+| [M2\_XBMBUTTONP](elref#xbmbuttonp) | Selectable XBM bitmap, which calls a user defined procedure |
+| [M2\_STRLIST](elref#strlist) | Selectable list of strings, which calls a user defined procedure |
 
 ### TSK Elements
 Elements for [touch screen support](t10).
 
-| [M2\_TSK](elref#TSK) | Selectable string, generate key event |
+| [M2\_TSK](elref#tsk) | Selectable string, generate key event |
 |:------------------------|:--------------------------------------|
-| [M2\_TSKP](elref#TSKP) | Selectable string, generate key event |
-| [M2\_XBMTSKP](elref#XBMTSKP) | Selectable XBM picture, generate key event |
+| [M2\_TSKP](elref#tskp) | Selectable string, generate key event |
+| [M2\_XBMTSKP](elref#xbmtskp) | Selectable XBM picture, generate key event |
 
 
 ### Additional Elements
 
-| [M2\_VSB](elref#VSB) | Vertical scroll bar |
+| [M2\_VSB](elref#vsb) | Vertical scroll bar |
 |:------------------------|:--------------------|
 
 
@@ -364,8 +364,8 @@ Elements for [touch screen support](t10).
     * `W`: Value is relative width according to the total width of the display (W64 = total display width, W32 = half display width, ...)
     * `h`: Height
     * `l`: Number of visible lines (required).
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
-  * See also: [X2LMENU](elref#X2LMENU)
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
+  * See also: [X2LMENU](elref#x2lmenu)
   * Example:
 
     ![http://wiki.m2tklib.googlecode.com/hg/pic/u8g/u8g_2lmenu.png](http://wiki.m2tklib.googlecode.com/hg/pic/u8g/u8g_2lmenu.png)
@@ -438,7 +438,7 @@ Elements for [touch screen support](t10).
     * `h`: Height.
     * 'W': Relative width (W64 = display width)
     * 'H': Relative height (H64 = display height)
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
   * Note 1: It is required to apply the width and height for this element.
   * Note 2: To center a toplevel element, put it into M2\_ALIGN:
     ```
@@ -507,7 +507,7 @@ Elements for [touch screen support](t10).
   * Format Options
     * `f`: Select a font, default is `f0`
     * `r`: `r1` read-only field, default is `r0` (v1.01 and above)
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
     * `w`: Width. Default: Width of the string.
     * `h`: Height. Default: Height of the selected font.
   * Example: The unsigned 8 bit value can be modified by the two button elements.
@@ -574,7 +574,7 @@ Elements for [touch screen support](t10).
     * `r`: `r1` read-only field, default is `r0` (v1.01 and above)
     * `w`: Width. Default: Width of the largest string.
     * `h`: Height. Default: Height of the selected font.
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
   * Note: `COMBOPTR` is available with v1.10
   * Note: `COMBOFN` is available with v1.11
   * Pictures: Combo-Field rendered on a KS0108 display:
@@ -664,7 +664,7 @@ Elements for [touch screen support](t10).
   * Format Options
     * `x`, `y`: Position of the element, if the parent element is a XYLIST.
     * `c`: Number of columns of the table
-  * Example: See [RADIO](elref#RADIO)
+  * Example: See [RADIO](elref#radio)
 
 ## HLIST
   * Protoype
@@ -686,8 +686,8 @@ Elements for [touch screen support](t10).
     * `list`: A list, defined with `M2_LIST`. Do **NOT** use '&' on the list argument.
   * Format Options
     * `r`: `r1` read-only field, default is `r0` (v1.01 and above)
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
-  * Example: See also [U32NUM](elref#U32NUM)
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
+  * Example: See also [U32NUM](elref#u32num)
     ```
     M2_LABEL(el_label, NULL, "Num: ");
     M2_U32NUM(el_text, "a1c4", &number);
@@ -711,7 +711,7 @@ Elements for [touch screen support](t10).
   * Available: v1.03
   * Description
 
-    INFO displays a string with up to 254 lines, each line with up to 40 characters. INFO works similar to [STRLIST](elref#STRLIST), however INFO assigns the calculated number of lines to `cnt`.
+    INFO displays a string with up to 254 lines, each line with up to 40 characters. INFO works similar to [STRLIST](elref#strlist), however INFO assigns the calculated number of lines to `cnt`.
   * Arguments
     * `el`: Name of the element.
     * `fmt`: Pointer (`const char *`) to the format string.
@@ -728,7 +728,7 @@ Elements for [touch screen support](t10).
     * `W`: Value is relative width according to the total width of the display (W64 = total display width, W32 = half display width, ...)
     * `f`: Font
     * `l`: Number of visible lines (required).
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
   * Note: One of `w` or `W` is required.
   * Example
     ```
@@ -744,7 +744,7 @@ Elements for [touch screen support](t10).
     M2_LIST(el_list1) = { &el_info1, &el_vsb1};
     M2_HLIST(el_part1, NULL, el_list1);
     ```
-  * Picture: INFO element on a DOGS102 Display (see also the [VSB Element](elref#VSB))
+  * Picture: INFO element on a DOGS102 Display (see also the [VSB Element](elref#vsb))
 
     ![http://wiki.m2tklib.googlecode.com/hg/pic/dogm128/dogs102_rapunzel.jpg](http://wiki.m2tklib.googlecode.com/hg/pic/dogm128/dogs102_rapunzel.jpg)
 
@@ -786,7 +786,7 @@ Elements for [touch screen support](t10).
   * Format Options
     * `b`: no border ("b0") or additional space at top and bottom ("b1")
     * `f`: Select a font, default is `f0`
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
     * `w`: Width. Default: Width of the string.
     * `h`: Height. Default: Height of the selected font.
   * Example 1:
@@ -885,7 +885,7 @@ Elements for [touch screen support](t10).
     * `f`: Select a font. This might have an effect on the icon size.
     * `r`: `r1` read-only field, default is `r0` (v1.01 and above)
     * `v`: Value
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
   * Picture
 
     Arduino Hardware with KS0066 16x4 LCD
@@ -949,13 +949,13 @@ Elements for [touch screen support](t10).
     * `n`: Change inital focus. Simulate `n` NEXT events. Default is 0 (first writable element) (Available with v1.09).
     * `v`: "Change root" value, will be the third argument to the "change root" callback procedure (change value, v1.09 and above).
     * `r`: `r1` read-only field, default is `r0` (v1.01 and above)
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
     * `w`: Width. Default: Width of the string.
     * `h`: Height. Default: Height of the selected font.
   * Example
-    * `setup()` and `loop()` procedures are removed for this example. These procedures are identical the [BUTTON](elref#BUTTON) example.
+    * `setup()` and `loop()` procedures are removed for this example. These procedures are identical the [BUTTON](elref#button) example.
     * Two different methods are used to switch between menues:
-      1. A [BUTTON](elref#BUTTON) element with the [setRoot](fnref#setRoot) function.
+      1. A [BUTTON](elref#button) element with the [setRoot](fnref#setRoot) function.
       1. The `ROOT` element.
     * This example also requires the forward declaration of the top-level elements `el_list1` and `el_list2`.
 
@@ -1013,7 +1013,7 @@ Elements for [touch screen support](t10).
     * `c`: Number of digits, e.g. "c2" allows numbers between "-99" and "+99". Note, that this setting must fit to the min and max value.
     * `f`: Select a font, default is `f0`
     * `r`: `r1` read-only field, default is `r0` (v1.01 and above).
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
   * Callback Procedure
 
     S8NUMFN requires a callback procedre.
@@ -1159,7 +1159,7 @@ Elements for [touch screen support](t10).
     * `W`: Value is relative width according to the total width of the display (W64 = total display width, W32 = half display width, ...)
     * `h`: Height
     * `l`: Number of visible lines (required).
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
     * `t`: Enable touch screen support (available with v1.11)
   * Note:
     * One of `w` or `W` is required. `e` or `E` will activate the additional first column.
@@ -1242,7 +1242,7 @@ Elements for [touch screen support](t10).
       * "a1": The user does not need to select the text field. The focus cycles between the character of the text field and all other elements of the parent.
     * `f`: Select a font, default is `f0`
     * `r`: `r1` read-only field, default is `r0` (v1.01 and above). Note: Option `a1` has precedence over `r1`.
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
   * Picture: Text input field on the DOGS102 Display
 
 
@@ -1286,7 +1286,7 @@ Elements for [touch screen support](t10).
   * Format Options
     * `f`: Select a font. This might have an effect on the icon size.
     * `r`: `r1` read-only field, default is `r0` (v1.01 and above)
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
   * Picture: See `M2_RADIO`
 
 ## TSK
@@ -1316,7 +1316,7 @@ Elements for [touch screen support](t10).
     * `strp`: This string will be displayed on the screen (PROGMEM).
   * Format Options
     * `f`: Select a font, default is `f0`
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
     * `w`: Width. Default: Width of the string.
     * `h`: Height. Default: Height of the selected font.
   * See also: [Tutorial 10 (Touch Screen Support)](t10)
@@ -1354,7 +1354,7 @@ Elements for [touch screen support](t10).
     * `c`: Number of digits, e.g. "c4" allows numbers between "0000" and "9999".
     * `f`: Select a font, default is `f0`
     * `r`: `r1` read-only field, default is `r0` (v1.01 and above). Note: Option `a1` has precedence over `r1`.
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
     * `.`: Provide position of the `.` character. This option does not affect the number itself. It just shows a dot at the screen at the specified position, counting from right side. Value "123" with option ".1" will appear as "12.3".
   * Callback Procedure
 
@@ -1434,7 +1434,7 @@ Elements for [touch screen support](t10).
     * `c`: Number of digits, e.g. "c2" allows numbers between "00" and "99". Note, that this setting must fit to the min and max value.
     * `f`: Select a font, default is `f0`
     * `r`: `r1` read-only field, default is `r0` (v1.01 and above).
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
   * Callback Procedure
 
     U8NUMFN requires a callback procedre.
@@ -1461,7 +1461,7 @@ Elements for [touch screen support](t10).
 
     ![http://wiki.m2tklib.googlecode.com/hg/pic/dogm128/dogm_de_u8.jpg](http://wiki.m2tklib.googlecode.com/hg/pic/dogm128/dogm_de_u8.jpg)
 
-  * Example: See the [BUTTON](elref#BUTTON) element.
+  * Example: See the [BUTTON](elref#button) element.
 
 ## VLIST
   * Protoype
@@ -1482,8 +1482,8 @@ Elements for [touch screen support](t10).
     * `fmt`: Pointer (`const char *`) to the format string.
     * `list`: A list, defined with `M2_LIST`. Do **NOT** use '&' on the list argument.
   * Format Options
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
-  * Example: See also [TEXT](elref#TEXT)
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
+  * Example: See also [TEXT](elref#text)
     ```
     M2_LABEL(el_label, NULL, "Enter Text:");
     M2_TEXT(el_text, NULL, text, TEXT_LEN);
@@ -1515,9 +1515,9 @@ Elements for [touch screen support](t10).
     * `w`: Width (required).
     * `h`: Height
     * `l`: Number of visible lines (required).
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
     * `t`: Enable touch screen support (available with v1.11). Selecting VSB via touch screen will do a "page down" on the connected list.
-  * Example: See [STRLIST](elref#STRLIST)
+  * Example: See [STRLIST](elref#strlist)
   * Picture: VSB element on a 16x4 LCD
 
     ![http://wiki.m2tklib.googlecode.com/hg/pic/lcd/lc_strlist.jpg](http://wiki.m2tklib.googlecode.com/hg/pic/lcd/lc_strlist.jpg)![http://wiki.m2tklib.googlecode.com/hg/pic/lcd/lc_rapunzel.jpg](http://wiki.m2tklib.googlecode.com/hg/pic/lcd/lc_rapunzel.jpg)
@@ -1577,8 +1577,8 @@ Elements for [touch screen support](t10).
     * `W`: Value is relative width according to the total width of the display (W64 = total display width, W32 = half display width, ...)
     * `h`: Height
     * `l`: Number of visible lines (required).
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
-  * See also: [2LMENU](elref#2LMENU)
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
+  * See also: [2LMENU](elref#2lmenu)
   * Example: From the Arduino MenuX2L example:
     ```
     uint8_t value = 0;
@@ -1650,7 +1650,7 @@ Elements for [touch screen support](t10).
   * Available: v1.09, U8glib variant only
   * Description
 
-    Same as [`M2\_BUTTON`](elref#BUTTON)/[`M2\_ROOT`](elref#ROOT), but will display a XBM bitmap instead of a string. If the `w` and/or `h` format options provide larger values than the XBM bitmap size, then the bitmap is centered into this direction.
+    Same as [`M2\_BUTTON`](elref#button)/[`M2\_ROOT`](elref#ROOT), but will display a XBM bitmap instead of a string. If the `w` and/or `h` format options provide larger values than the XBM bitmap size, then the bitmap is centered into this direction.
   * Arguments
     * `el`: Name of the element.
     * `fmt`: Pointer (`const char *`) to the format string.
@@ -1670,7 +1670,7 @@ Elements for [touch screen support](t10).
     * `w`: Absolute pixel width (defaults to width of the picture, larger value will center the picture).
     * `W`: Relative width according to the total width of the display (W64 = total display width, W32 = half display width, ...)
     * `r`: `r1` read-only field, default is `r0` (v1.01 and above)
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
   * Example:
 
     ![http://wiki.m2tklib.googlecode.com/hg/pic/u8g/u8g_select_xbm.png](http://wiki.m2tklib.googlecode.com/hg/pic/u8g/u8g_select_xbm.png)
@@ -1723,7 +1723,7 @@ Elements for [touch screen support](t10).
   * Available: v1.09, U8glib variant only
   * Description
 
-    Same as [`M2\_LABEL`](elref#LABEL), but will display a XBM bitmap instead of a string. If the `w` and/or `h` format options provide larger values than the XBM bitmap size, then the bitmap is centered into this direction.
+    Same as [`M2\_LABEL`](elref#label), but will display a XBM bitmap instead of a string. If the `w` and/or `h` format options provide larger values than the XBM bitmap size, then the bitmap is centered into this direction.
   * Arguments
     * `el`: Name of the element.
     * `fmt`: Pointer (`const char *`) to the format string.
@@ -1736,7 +1736,7 @@ Elements for [touch screen support](t10).
     * `H`: Relative height according to the total height of the display (H64 = total display height, H32 = half display height, ...)
     * `w`: Absolute pixel width (defaults to width of the picture).
     * `W`: Relative width according to the total width of the display (W64 = total display width, W32 = half display width, ...)
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
 
 ## XBMTSKP
   * Protoype
@@ -1767,7 +1767,7 @@ Elements for [touch screen support](t10).
     * `H`: Relative height according to the total height of the display (H64 = total display height, H32 = half display height, ...)
     * `w`: Absolute pixel width (defaults to width of the picture).
     * `W`: Relative width according to the total width of the display (W64 = total display width, W32 = half display width, ...)
-    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#XYLIST).
+    * `x`, `y`: Position of the element, if the parent element is a [XYLIST](elref#xylist).
   * See also: [Tutorial 10 (Touch Screen Support)](t10)
 
 ## XYLIST
@@ -1790,7 +1790,7 @@ Elements for [touch screen support](t10).
     * `list`: A list, defined with `M2_LIST`. Do **NOT** use '&' on the list argument.
   * Format Options
     * `x`, `y`: Position of the element, if the parent element is also a XYLIST.
-  * Example: The sub-elements have x and y format options in their format string to describe the position within the XYLIST. The complete example is show at the [button element](elref#BUTTON).
+  * Example: The sub-elements have x and y format options in their format string to describe the position within the XYLIST. The complete example is show at the [button element](elref#button).
     ```
     M2_U8NUM(el_u8num, "x15y20", 0, 255, &value);
     M2_BUTTON(el_plus10, "x0y1", "-10", fn_minus10);
