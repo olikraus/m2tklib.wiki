@@ -8,6 +8,7 @@ This page describes special procedures for the U8g subsystem. These procedures a
 # Graphics Handler
 
 The graphics handler must be provided to M2tklib. Within the Arduino Environment this is the last argument to the [M2tk Constructor](fnref#M2tk.md).
+
 | Handler        | Library  | Include | Focus | Highlight    | Font |  Description |
 |:---------------|:---------|:--------|:------|:-------------|:-----|:-------------|
 | m2\_gh\_u8g\_bf  | [U8glib](http://code.google.com/p/u8glib/) | `m2ghu8g.h` | Box   | Frame        | setFont | B/W Handler  |
