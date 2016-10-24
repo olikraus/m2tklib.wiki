@@ -14,8 +14,8 @@ void m2_CheckKey(void)
   * Description
 > Calls the event source to check hardware events. The event source is applied during the startup procedure of the library. The internal debounce algorithm requires this procedure to be called as often as possible.
 
-> This procedure also polls the incremental rotary encoder (see [Tutorial 9](t09.md)).
-  * See also: [M2tk](fnref#M2tk.md)
+> This procedure also polls the incremental rotary encoder (see [Tutorial 9](t09)).
+  * See also: [M2tk](fnref#m2tk)
 
 ## clear
   * C++ Prototype
@@ -29,7 +29,7 @@ void m2_Clear(void)
   * Description
 > Remove the entire element hierarchy from `m2tklib`. This will remove the menu from the output device and also stops the event processing. However, events are still queued. Use `setRoot()` to apply another menu and enable event processing again.
   * Note: This is equivalent to `setRoot(NULL)`
-  * See also: [M2tk](fnref#M2tk.md) [BUTTON Element](elref#BUTTON.md)
+  * See also: [M2tk](fnref#m2tk) [BUTTON Element](elref#button)
 
 ## draw
   * C++ Prototype
@@ -62,7 +62,7 @@ void loop() {
   } while( dogm.next() );
 }
 ```
-  * See also: [M2tk](fnref#M2tk.md)
+  * See also: [M2tk](fnref#m2tk)
 
 ## getKey
   * C++ Prototype
@@ -77,8 +77,8 @@ uint8_t m2_GetKey(void)
 
 > Returns an event (for example key press events). This procedure returns 	 immediately. `M2_KEY_NONE` is returned, if there are no events.
   * Return: `M2_KEY_NONE` if there are no events. Other values are `M2_KEY_SELECT`, `M2_KEY_SELECT2` (v1.11), `M2_KEY_EXIT, `M2\_KEY\_NEXT`, `M2\_KEY\_PREV`, `M2\_KEY\_DATA\_UP`, `M2\_KEY\_DATA\_DOWN`, `M2\_KEY\_REFRESH`.
-  * Note: This procedure should not be called if there is a visible menu. Calling this procedure will remove the key from the event queue. The event will have no effect on the menu any more. There is only one [application](t06glcd.md), where this procedure might be usefull. Usually keys are handled by `handleKey()`.
-  * See also: [handleKey](fnref#handleKey.md)
+  * Note: This procedure should not be called if there is a visible menu. Calling this procedure will remove the key from the event queue. The event will have no effect on the menu any more. There is only one [application](t06glcd), where this procedure might be usefull. Usually keys are handled by `handleKey()`.
+  * See also: [handleKey](fnref#handlekey)
 
 
 
@@ -93,13 +93,13 @@ m2_rom_void_p M2tk::getRoot(void)
 m2_rom_void_p m2_GetRoot(void)
 ```
   * Description
-> > Return the current root element. This will return the element which was passed to the [constructor](fnref#M2tk.md) or to [m2\_Init()](fnref#M2tk.md). The root element might be changed by the [ROOT button](elref#ROOT.md) or by [setRoot()](fnref#setRoot.md)
+> > Return the current root element. This will return the element which was passed to the [constructor](fnref#m2tk) or to [m2\_Init()](fnref#m2tk). The root element might be changed by the [ROOT button](elref#root) or by [setRoot()](fnref#setroot)
   * Arguments
   * Return: The current root element
-  * See also: [M2tk](fnref#M2tk.md), [handleKey](fnref#handleKey.md), [setRoot](fnref#setRoot.md)
+  * See also: [M2tk](fnref#m2tk), [handleKey](fnref#handlekey), [setRoot](fnref#setroot)
 
 ## Init
-  * See [M2tk](fnref#M2tk.md)
+  * See [M2tk](fnref#m2tk)
 
 ## handleKey
   * C++ Prototype
@@ -127,7 +127,7 @@ void loop() {
   }
 }
 ```
-  * See also: [M2tk](fnref#M2tk.md), [draw](fnref#draw.md), [getKey](fnref#getKey.md)
+  * See also: [M2tk](fnref#m2tk), [draw](fnref#draw), [getKey](fnref#getkey)
 
 ## M2tk
   * C++ Prototype
@@ -153,13 +153,13 @@ Event source
 | m2\_es\_sdl     | Event source for the SDL library. |   |
 |:----------------|:----------------------------------|:--|
 | m2\_es\_arduino | Event source for Arduino environment. One button per pin. | |
-| m2\_es\_arduino\_rotary\_encoder | `m2_es_arduino` with additional support for incremental rotary encoder ([Tutorial 9](t09.md)) | v1.09 |
-| m2\_es\_arduino\_serial | Reads input from Arduino Serial Monitor ([Tutorial 7](t07.md)) | |
+| m2\_es\_arduino\_rotary\_encoder | `m2_es_arduino` with additional support for incremental rotary encoder ([Tutorial 9](t09)) | v1.09 |
+| m2\_es\_arduino\_serial | Reads input from Arduino Serial Monitor ([Tutorial 7](t07)) | |
 | m2\_es\_avr\_u8g | Event source for AVR environment. One button per pin. | |
 | m2\_es\_avr\_rotary\_encoder\_u8g | Event source `m2_es_avr_u8g` with support for incremental rotary encoder. | v1.09 |
 
 
-The event source reads input from external pins to generate key events. The external pin number is assigned with [setPin()](fnref#setPin.md).
+The event source reads input from external pins to generate key events. The external pin number is assigned with [setPin()](fnref#setpin).
 External pin number can be assigned to:
   * `M2_KEY_SELECT`: Event sources m2\_es\_arduino, m2\_es\_arduino\_rotary\_encoder and m2\_es\_avr\_u8g will generate a `M2_KEY_SELECT` if the corresponding pin is low.
   * `M2_KEY_SELECT2`: Identical to `M2_KEY_SELECT` (v1.11)
@@ -183,7 +183,7 @@ Event handler
 | m2\_eh\_4bd     | Four button handler (explicit data entry) | `M2_KEY_SELECT`, `M2_KEY_NEXT`, `M2_KEY_PREV`, `M2_KEY_EXIT`, `M2_KEY_HOME`, `M2_KEY_HOME2` |
 | m2\_eh\_6bs     | Six button handler | `M2_KEY_SELECT`, `M2_KEY_NEXT`, `M2_KEY_PREV`, `M2_KEY_EXIT`, `M2_KEY_DATA_UP`, `M2_KEY_DATA_DOWN`, `M2_KEY_HOME`, `M2_KEY_HOME2`, `M2_KEY_Q1` ... `M2_KEY_Q4` |
 
-The `M2_KEY_HOME` event is available with version 1.09. The `M2_KEY_HOME` will activate the home menu, which can be set with [setHome()](fnref#setHome.md).
+The `M2_KEY_HOME` event is available with version 1.09. The `M2_KEY_HOME` will activate the home menu, which can be set with [setHome()](fnref#sethome).
 The `M2_KEY_HOME2` event is available with version 1.11.
 
 Quick keys `M2_KEY_Q1` ... `M2_KEY_Q4` are available with version 1.11.
@@ -212,7 +212,7 @@ Graphics handler
 | m2\_gh\_u8g\_cffs | [U8glib](http://code.google.com/p/u8glib/) | `m2ghu8g.h` | Shadow Frame | Shadow Frame   | setFont | 332 Color Handler  |
 | m2\_gh\_arduino\_serial  | Arduino Serial Monitor | `m2.h`  | `[ ]` |              | fixed | Simulation of 4x20 Character LCD |
 
-Graphic handlers are described in more detail on the [Graphics Handler Wiki Page](ghref.md) and [U8glib Graphics Handler Wiki](u8gref.md).
+Graphic handlers are described in more detail on the [Graphics Handler Wiki Page](ghref) and [U8glib Graphics Handler Wiki](u8gref).
 
 ## setFont
   * C++ Prototype
@@ -248,7 +248,7 @@ void setup() {
   // ...
 }
 ```
-  * See also: [M2tk](fnref#M2tk.md) [Font Option 'f'](http://code.google.com/p/m2tklib/wiki/elref#Fonts)
+  * See also: [M2tk](fnref#m2tk) [Font Option 'f'](http://code.google.com/p/m2tklib/wiki/elref#Fonts)
 
 ## setHome
 ## setHome2
@@ -267,7 +267,7 @@ void m2_SetHome2(m2_rom_void_p element)
   * Arguments
     * `element`: Root element of a menu structure.
   * Note: `setHome` procedure is available with v1.09. `setHome2` procedure is available with v1.11.
-  * See also: [M2tk](fnref#M2tk.md)
+  * See also: [M2tk](fnref#m2tk)
 
 ## setKey
   * C++ Prototype
@@ -282,7 +282,7 @@ void m2_SetKey(uint8_t key)
 > > Put a key event into the queue. It is safe to call this procedure inside an interrupt procedure (ISR).
   * Arguments
     * `key`: A key event (`M2_KEY_NEXT`, `M2_KEY_PREV`, ...).
-  * See also: [M2tk](fnref#M2tk.md)
+  * See also: [M2tk](fnref#m2tk)
 
 ## `SetLiquidCrystal`
   * Include
@@ -295,7 +295,7 @@ void m2_SetKey(uint8_t key)
 void m2_SetLiquidCrystal(LiquidCrystal *lc_ptr, uint8_t cols, uint8_t rows)
 ```
   * Description
-> > Apply the address of the Liquid Crystal object to the graphics handler [m2\_gh\_lc](ghref#m2_gh_lc.md). A call to this procedure is only useful if  [m2\_gh\_lc](ghref#m2_gh_lc.md) is passed as an argument to [M2tk](fnref#M2tk.md).
+> > Apply the address of the Liquid Crystal object to the graphics handler [m2\_gh\_lc](ghref#m2_gh_lc). A call to this procedure is only useful if  [m2\_gh\_lc](ghref#m2_gh_lc) is passed as an argument to [M2tk](fnref#m2tk).
   * Arguments
     * `lc_ptr`: Address of the lcd object.
     * `cols`: Number of columns of the character display.
@@ -310,7 +310,7 @@ void setup() {
   m2.setPin(M2_KEY_NEXT, uiKeyNextPin);
 }
 ```
-  * See also: [M2tk](fnref#M2tk.md), [m2\_gh\_lc](ghref#m2_gh_lc.md)
+  * See also: [M2tk](fnref#m2tk), [m2\_gh\_lc](ghref#m2_gh_lc)
 
 
 ## setPin
@@ -338,9 +338,9 @@ void setup() {
   m2_SetPin(M2_KEY_NEXT, 3);
 }
 ```
-    * A complete example is [here](elref#BUTTON.md).
+    * A complete example is [here](elref#button).
   * Note: `M2_KEY_HOME` is available with v1.09.
-  * See also: [M2tk](fnref#M2tk.md)
+  * See also: [M2tk](fnref#m2tk)
 
 ## setRoot
   * C++ Prototype
@@ -353,14 +353,14 @@ void m2_SetRoot(m2_rom_void_p element)
 void m2_SetRootExtended(m2_rom_void_p element, uint8_t next_cnt, uint8_t change_value)
 ```
   * Description
-> > Change and apply a new menu structure. The new root element is assigned within the next call to [handleKey()](fnref#handleKey.md). The focus cursor in the new menu structure will be placed at the first selectable or writable element if `next_cnt` is not provided or zero. For any other value of `next_cnt`, the focus cursor will be moved forward (`next_cnt` steps).
+> > Change and apply a new menu structure. The new root element is assigned within the next call to [handleKey()](fnref#handlekey). The focus cursor in the new menu structure will be placed at the first selectable or writable element if `next_cnt` is not provided or zero. For any other value of `next_cnt`, the focus cursor will be moved forward (`next_cnt` steps).
   * Arguments
     * `element`: The new root element of the menu.
     * `next_cnt`: Number of `NEXT` events, send to the new root element.
     * `change_value`: This value will be passed to the "root change" callback
   * Note: The `next_cnt` and `change_value` arguments are available with v1.09.
-  * Example: See [ROOT element](elref#ROOT.md)
-  * See also: [M2tk](fnref#M2tk.md), [handleKey](fnref#handleKey.md)
+  * Example: See [ROOT element](elref#root)
+  * See also: [M2tk](fnref#m2tk), [handleKey](fnref#handlekey)
 
 
 ## setRootChangeCallback
@@ -384,5 +384,5 @@ void root_change_cb(m2_rom_void_p new_root, m2_rom_void_p old_root, uint8_t chan
 
 # Links
 
-  * [Wiki Start Page](m2tklib.md)
+  * [Wiki Start Page](m2tklib)
   * [Project Home](http://code.google.com/p/m2tklib/)

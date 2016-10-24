@@ -1,10 +1,10 @@
 
 
 # Specification
-  * File selection box implemented with [M2\_STRLIST](elref#STRLIST.md)
+  * File selection box implemented with [M2\_STRLIST](elref#strlist)
   * Extended (left) column for directory and file icons
-  * Limited to (about) 250 items per directory (restriction of [M2\_STRLIST](elref#STRLIST.md))
-  * Selected file is returned as current element in the [mass storage API](mas.md)
+  * Limited to (about) 250 items per directory (restriction of [M2\_STRLIST](elref#strlist))
+  * Selected file is returned as current element in the [mass storage API](mas)
 
 File selection box without icons:
 
@@ -19,12 +19,12 @@ File selection box with icons:
 
 ## Software Structure
 
-The code pattern will use the [M2\_STRLIST](elref#STRLIST.md) element. All important tasks are done inside the callback procedure of the [M2\_STRLIST](elref#STRLIST.md) element:
-  * Calculate and assign the total number of entries for [M2\_STRLIST](elref#STRLIST.md) element. This is done at startup of [M2\_STRLIST](elref#STRLIST.md) and for any directory change (`M2_STRLIST_MSG_NEW_DIALOG` message).
-  * Return the string and optional icon for each line line of the [M2\_STRLIST](elref#STRLIST.md) element (`M2_STRLIST_MSG_GET_STR` and `M2_STRLIST_MSG_GET_EXTENDED_STR` message).
+The code pattern will use the [M2\_STRLIST](elref#strlist) element. All important tasks are done inside the callback procedure of the [M2\_STRLIST](elref#strlist) element:
+  * Calculate and assign the total number of entries for [M2\_STRLIST](elref#strlist) element. This is done at startup of [M2\_STRLIST](elref#strlist) and for any directory change (`M2_STRLIST_MSG_NEW_DIALOG` message).
+  * Return the string and optional icon for each line line of the [M2\_STRLIST](elref#strlist) element (`M2_STRLIST_MSG_GET_STR` and `M2_STRLIST_MSG_GET_EXTENDED_STR` message).
   * Change directory or return the selected file (`M2_STRLIST_MSG_SELECT` message)
 
-The [mass storage subsystem](mas.md) can be used by the `M2_STRLIST` callback procedure. The [mass storage subsystem](mas.md) is an interface to a mass storage library:
+The [mass storage subsystem](mas) can be used by the `M2_STRLIST` callback procedure. The [mass storage subsystem](mas) is an interface to a mass storage library:
 
 ![http://wiki.m2tklib.googlecode.com/hg/pic/mas.png](http://wiki.m2tklib.googlecode.com/hg/pic/mas.png)
 
@@ -110,5 +110,5 @@ M2_HLIST(el_top_fs, NULL, list_fs_strlist);
 
 # Links
 
-  * [Wiki Start Page](m2tklib.md)
+  * [Wiki Start Page](m2tklib)
   * [Project Home](http://code.google.com/p/m2tklib/)

@@ -2,7 +2,7 @@
 
 # Introduction
 
-Any output of `m2tklib` is passed to a special procedure, which is called the "graphics handler". This graphic handler is assigned during the [setup](fnref#M2tk.md) of the library. The graphic handler is responsible for the following tasks:
+Any output of `m2tklib` is passed to a special procedure, which is called the "graphics handler". This graphic handler is assigned during the [setup](fnref#m2tk) of the library. The graphic handler is responsible for the following tasks:
   * Setup of the graphics subsystem
   * Interaction with the graphics subsystem (e.g. draw text)
   * Style and design definition (e.g. border style)
@@ -24,7 +24,7 @@ The remaining part of this document will describe the available graphics handler
 
 A generic Liquid Crystal handler.
 
-It is required to setup the Liquid Crystal library and pass the library object to this handler with the help of the additional procedure [m2\_SetLiquidCrystal()](fnref#SetLiquidCrystal.md)
+It is required to setup the Liquid Crystal library and pass the library object to this handler with the help of the additional procedure [m2\_SetLiquidCrystal()](fnref#setliquidcrystal)
 
 Properties of `m2_gh_lc`
   * Support most character LCD sizes
@@ -47,7 +47,7 @@ LiquidCrystal lcd(12, 11, 5, 4, 3, 2);
 ```
 M2tk m2(&root_element, m2_es_arduino, m2_eh_2bs, m2_gh_lc);
 ```
-  1. Pass `lcd` object to the graphics handler (see also [m2\_SetLiquidCrystal()](fnref#SetLiquidCrystal.md)
+  1. Pass `lcd` object to the graphics handler (see also [m2\_SetLiquidCrystal()](fnref#setliquidcrystal)
 ```
 void setup() {
   m2_SetLiquidCrystal(&lcd, 16, 2);
@@ -183,7 +183,7 @@ Properties of `m2_gh_glcd_bf`
 
 ### m2\_gh\_glcd\_ubf
 
-See `m2_gh_glcd_bf`, however fonts are not preselected and must be assigned with [setFont](fnref#setFont.md).
+See `m2_gh_glcd_bf`, however fonts are not preselected and must be assigned with [setFont](fnref#setfont).
 Available fonts:
   * `m2_Arial14`
   * `m2_System5x7`
@@ -192,7 +192,7 @@ Available fonts:
 
 ### m2\_gh\_glcd\_uffs
 
-See `m2_gh_glcd_ffs`, however fonts are not preselected and must be assigned with [setFont](fnref#setFont.md).
+See `m2_gh_glcd_ffs`, however fonts are not preselected and must be assigned with [setFont](fnref#setfont).
 Available fonts:
   * `m2_Arial14`
   * `m2_System5x7`
@@ -226,7 +226,7 @@ Available fonts:
 # U8glib
 
   * Graphics Library: U8glib
-  * [M2tklib Wiki Page](u8gref.md)
+  * [M2tklib Wiki Page](u8gref)
   * WWW: http://code.google.com/p/u8glib/
   * Graphics Hardware: http://code.google.com/p/u8glib/wiki/device
   * Additional Include: `#include "m2ghu8g.h"`
@@ -236,5 +236,5 @@ Available fonts:
 
 # Links
 
-  * [Wiki Start Page](m2tklib.md)
+  * [Wiki Start Page](m2tklib)
   * [Project Home](http://code.google.com/p/m2tklib/)

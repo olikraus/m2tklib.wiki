@@ -10,14 +10,14 @@ This tutoral will show how to read and process input from the user.
 This is how `m2tklib` works:
   1. Detect a user input and convert the input into an internal `m2tklib` "event". This step depends on the hardware.
   1. Process the "event". This is independent from the hardware
-  1. Display the result (see previous [Tutorial](t01dogm.md))
+  1. Display the result (see previous [Tutorial](t01dogm))
 
 All three steps are handled by "callback" procedures.
   1. **Event Source**: Translate Hardware events into `m2tklib` "events". Within the Arduino Environment this is usually `m2_es_arduino` (Others are `m2_es_arduino_rotary_encoder` or `m2_es_arduino_serial`).
   1. **Event Handler**: The event handler defines which and how events are handled. Bigger event handlers like the `m2_eh_6bs` can handle many events (hardware buttons) but also need more memory than small event handlers like the `m2_eh_2bs` which supports two buttons. In principle all event handlers can be used with all input fields. But if there is only a very limited number of hardware buttons, than it might be less comfortable for the user to enter data. On the other hand, sometimes it is required to build really small devices with only a view number of buttons.
   1. **Graphics Handler**: The graphics handler allows `m2tklib` to operate independently from the underlaying output device. For each supported output device, there is at least one graphics handler. Additionally the graphics handler defines the style how the user input fields (elements) are displayed. Two handlers for the `GLCD` library are the `m2_gh_glcd_bf` (minimizes occupied space on the output device) and the `m2_gh_glcd_ffs` (it has a nice shadow-like frame).
 
-All available callback procedures (handlers) are listed [here](fnref#M2tk.md).
+All available callback procedures (handlers) are listed [here](fnref#m2tk).
 
 ## Example
 
@@ -79,6 +79,6 @@ There are two more procedures in the main `loop`:
 
 # Links
 
-  * Previous Tutorial: [Tutorial 1: Hello World](t01glcd.md)
-  * Next Tutorial: [Tutorial 3: User Interface Design](t03.md)
-  * [Wiki Start Page](m2tklib.md)
+  * Previous Tutorial: [Tutorial 1: Hello World](t01glcd)
+  * Next Tutorial: [Tutorial 3: User Interface Design](t03)
+  * [Wiki Start Page](m2tklib)

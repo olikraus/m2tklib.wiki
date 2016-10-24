@@ -82,7 +82,7 @@ This will allow the program to wait for a key event, which enables the menu agai
 
 ### Disable the Menu
 To disable the menu, set`&m2_null_element` as root element.
-This could be done by the [setRoot](fnref#setRoot.md) procedure or by the [M2\_ROOT](elref#ROOT.md) element.
+This could be done by the [setRoot](fnref#setroot) procedure or by the [M2\_ROOT](elref#root) element.
 As a result, `M2_ROOT` could be a button to switch to the graphics screen:
 ```
 M2_ROOT(el_switch_to_graphics, NULL, "Show Graphics", &m2_null_element);    // selecting this, will remove all menues
@@ -157,5 +157,5 @@ if ( m2.handleKey() ) {
 
 # Links
 
-  * Previous Tutorial: [Tutorial 5: Simultaneous Operation](t05.md)
-  * [Wiki Start Page](m2tklib.md)
+  * Previous Tutorial: [Tutorial 5: Simultaneous Operation](t05)
+  * [Wiki Start Page](m2tklib)

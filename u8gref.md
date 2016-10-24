@@ -7,7 +7,7 @@ This page describes special procedures for the U8g subsystem. These procedures a
 
 # Graphics Handler
 
-The graphics handler must be provided to M2tklib. Within the Arduino Environment this is the last argument to the [M2tk Constructor](fnref#M2tk.md).
+The graphics handler must be provided to M2tklib. Within the Arduino Environment this is the last argument to the [M2tk Constructor](fnref#m2tk).
 
 | Handler        | Library  | Include | Focus | Highlight    | Font |  Description |
 |:---------------|:---------|:--------|:------|:-------------|:-----|:-------------|
@@ -47,7 +47,7 @@ void m2_SetU8g(u8g_t *u8g, m2_gfx_fnptr gh_icon_draw)
     * `u8g`: Pointer to the u8g structure
     * `gh_icon_draw` for `M2_TOGGLE` and `M2_RADIO`: Values are: `m2_u8g_font_icon` (Icons are taken from a font) or `m2_u8g_box_icon` (Icon is a box with the size of the current font)
   * Return: -
-  * See also: [M2tk](fnref#M2tk.md) [m2\_SetU8gToggleFontIcon](u8gref#m2_SetU8gToggleFontIcon.md) [m2\_SetU8gRadioFontIcon](u8gref#m2_SetU8gRadioFontIcon.md)
+  * See also: [M2tk](fnref#m2tk) [m2\_SetU8gToggleFontIcon](u8gref#m2_setu8gtogglefonticon) [m2\_SetU8gRadioFontIcon](u8gref#m2_setu8gradiofonticon)
   * Example: Setup sequence for Arduino Environment:
 ```
 // Arduino setup procedure (called only once)
@@ -77,8 +77,8 @@ void m2_SetU8gAdditionalReadOnlyXBorder(uint8_t w)
   * Arguments
     * `w`: Number of pixel, added to the left and right side of a label (read only element). Default is 1.
   * Return: -
-  * See also: [m2\_SetU8g](u8gref#m2_SetU8g.md)
-  * Examples: The effect is similar to [m2\_SetU8gInvisibleFrameXBorder](u8gref#m2_SetU8gInvisibleFrameXBorder.md), only for label elements. The left picture shows the value 0 (no space between ":" and "N"). The right picture shows the default value 1.
+  * See also: [m2\_SetU8g](u8gref#m2_setu8g)
+  * Examples: The effect is similar to [m2\_SetU8gInvisibleFrameXBorder](u8gref#m2_setu8ginvisibleframexborder), only for label elements. The left picture shows the value 0 (no space between ":" and "N"). The right picture shows the default value 1.
 ![http://wiki.m2tklib.googlecode.com/hg/pic/u8g/u8g_strlist_ro_adj_0.png](http://wiki.m2tklib.googlecode.com/hg/pic/u8g/u8g_strlist_ro_adj_0.png)
 ![http://wiki.m2tklib.googlecode.com/hg/pic/u8g/u8g_strlist_ro_adj_1.png](http://wiki.m2tklib.googlecode.com/hg/pic/u8g/u8g_strlist_ro_adj_1.png)
 
@@ -92,7 +92,7 @@ void m2_SetU8gAdditionalTextXBorder(uint8_t w)
   * Arguments
     * `w`: Number of pixel, added to the left and right side of a text. Default is 1.
   * Return: -
-  * See also: [m2\_SetU8g](u8gref#m2_SetU8g.md)
+  * See also: [m2\_SetU8g](u8gref#m2_setu8g)
   * Examples: From left to right, values are 0, 1 and 2:
 
 ![http://wiki.m2tklib.googlecode.com/hg/pic/u8g/u8g_adj_style_0_0.png](http://wiki.m2tklib.googlecode.com/hg/pic/u8g/u8g_adj_style_0_0.png)
@@ -109,7 +109,7 @@ void m2_SetU8gInvisibleFrameXBorder(uint8_t w)
   * Arguments
     * `w`: Number of pixel, added to the left and right side of a frame box. Default is 1.
   * Return: -
-  * See also: [m2\_SetU8g](u8gref#m2_SetU8g.md)
+  * See also: [m2\_SetU8g](u8gref#m2_setu8g)
   * Examples: From left to right, values are 0, 1 and 2:
 
 ![http://wiki.m2tklib.googlecode.com/hg/pic/u8g/u8g_adj_style_0_0.png](http://wiki.m2tklib.googlecode.com/hg/pic/u8g/u8g_adj_style_0_0.png)
@@ -128,7 +128,7 @@ void m2_SetU8gRadioFontIcon(const u8g_fntpgm_uint8_t *font, uint8_t active, uint
     * `active`: Character code of the active radio button.
     * `inactive`: Character code of the inactive radio button.
   * Return: -
-  * See also: [m2\_SetU8g](u8gref#m2_SetU8g.md) [m2\_SetU8gToggleFontIcon](u8gref#m2_SetU8gToggleFontIcon.md)
+  * See also: [m2\_SetU8g](u8gref#m2_setu8g) [m2\_SetU8gToggleFontIcon](u8gref#m2_setu8gtogglefonticon)
 
 ## `m2_SetU8gToggleFontIcon`
   * C Prototype
@@ -142,7 +142,7 @@ void m2_SetU8gToggleFontIcon(const u8g_fntpgm_uint8_t *font, uint8_t active, uin
     * `active`: Character code of the active toggle button.
     * `inactive`: Character code of the inactive toggle button.
   * Return: -
-  * See also: [m2\_SetU8g](u8gref#m2_SetU8g.md) [m2\_SetU8gRadioFontIcon](u8gref#m2_SetU8gRadioFontIcon.md)
+  * See also: [m2\_SetU8g](u8gref#m2_setu8g) [m2\_SetU8gRadioFontIcon](u8gref#m2_setu8gradiofonticon)
 
 # Global Variables
 

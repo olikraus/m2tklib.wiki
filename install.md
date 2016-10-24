@@ -5,7 +5,7 @@
 
 ## AVR Environment
 
-Step by step instructions with Atmel Studio 6 are [here](as6.md).
+Step by step instructions with Atmel Studio 6 are [here](as6).
 
 ## Arduino Environment
 
@@ -43,5 +43,5 @@ utility/mas_arduino_sd.cpp
 
 # Links
 
-  * [Wiki Start Page](m2tklib.md)
+  * [Wiki Start Page](m2tklib)
   * [Project Home](http://code.google.com/p/m2tklib/)

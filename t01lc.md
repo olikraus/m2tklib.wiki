@@ -8,7 +8,7 @@ This tutorial will show:
 
 ## Theory
 
-The purpose of the m2tklib is to interact with the user. M2tklib reads button events (see also [Tutorial 2](t02lc.md)) and
+The purpose of the m2tklib is to interact with the user. M2tklib reads button events (see also [Tutorial 2](t02lc)) and
 displays something on an output device. This first example will display a small text on the LCD. Three
 parts are required:
   * Define the output for the (Graphics-/Character) LCD. This is called an element tree.
@@ -106,5 +106,5 @@ Result (16x4 LCD, green background):
 
 # Links
 
-  * Next Tutorial: [Tutorial 2: User Input](t02lc.md)
-  * [Wiki Start Page](m2tklib.md)
+  * Next Tutorial: [Tutorial 2: User Input](t02lc)
+  * [Wiki Start Page](m2tklib)

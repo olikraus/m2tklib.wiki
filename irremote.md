@@ -30,5 +30,5 @@ M2tk::M2tk(..., m2_es_arduino_ir, ..., ...)
 
 # Links
 
-  * [Wiki Start Page](m2tklib.md)
+  * [Wiki Start Page](m2tklib)
   * [Project Home](http://code.google.com/p/m2tklib/)

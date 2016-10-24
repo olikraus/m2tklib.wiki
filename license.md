@@ -16,5 +16,5 @@ given here: http://code.google.com/p/u8glib/wiki/fontgroup
 
 # Links
 
-  * [Wiki Start Page](m2tklib.md)
+  * [Wiki Start Page](m2tklib)
   * [Project Home](http://code.google.com/p/m2tklib/)

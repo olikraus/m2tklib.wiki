@@ -76,7 +76,7 @@ uint8_t mas_ChDir(const char *subdir);
 
   * Example:
 
-  * See also: [mas\_ChDirUp](mas#mas_ChDirUp.md), [mas\_ChDirRoot](mas#mas_ChDirRoot.md)
+  * See also: [mas\_ChDirUp](mas#mas_chdirup), [mas\_ChDirRoot](mas#mas_chdirroot)
 
 ## `mas_ChDirRoot`
   * Include `mas.h`
@@ -98,7 +98,7 @@ void mas_ChDirRoot(void);
 
   * Example:
 
-  * See also: [mas\_ChDir](mas#mas_ChDir.md), [mas\_ChDirUp](mas#mas_ChDirUp.md)
+  * See also: [mas\_ChDir](mas#mas_chdir), [mas\_ChDirUp](mas#mas_chdirup)
 
 ## `mas_ChDirUp`
   * Include `mas.h`
@@ -121,7 +121,7 @@ uint8_t mas_ChDirUp(void);
 
   * Example:
 
-  * See also: [mas\_ChDir](mas#mas_ChDir.md), [mas\_ChDirRoot](mas#mas_ChDirRoot.md)
+  * See also: [mas\_ChDir](mas#mas_chdir), [mas\_ChDirRoot](mas#mas_chdirroot)
 
 ## `mas_Init`
   * Include `mas.h`
@@ -154,7 +154,7 @@ uint8_t mas_Init(mas_device_fn *device, void *arg);
 
   * Example:
 
-  * See also: [mas\_GetDirEntry](mas#mas_GetDirEntry.md), [mas\_GetFilename](mas#mas_GetFilename.md)
+  * See also: [mas\_GetDirEntry](mas#mas_getdirentry), [mas\_GetFilename](mas#mas_getfilename)
 
 
 
@@ -166,7 +166,7 @@ uint8_t mas_Init(mas_device_fn *device, void *arg);
 uint8_t mas_IsDir(void);
 ```
   * Description:
-> > Returns `!= 0` if the current entry is a directory name. The current entry is updated by [mas\_GetDirEntry](mas#mas_GetDirEntry.md). The name of the sub-directory is returned by [mas\_GetFilename](mas#mas_GetFilename.md).
+> > Returns `!= 0` if the current entry is a directory name. The current entry is updated by [mas\_GetDirEntry](mas#mas_getdirentry). The name of the sub-directory is returned by [mas\_GetFilename](mas#mas_getfilename).
 
   * Arguments:
 
@@ -178,7 +178,7 @@ uint8_t mas_IsDir(void);
 
   * Example:
 
-  * See also: [mas\_GetDirEntry](mas#mas_GetDirEntry.md), [mas\_GetFilename](mas#mas_GetFilename.md)
+  * See also: [mas\_GetDirEntry](mas#mas_getdirentry), [mas\_GetFilename](mas#mas_getfilename)
 
 
 
@@ -203,7 +203,7 @@ uint8_t mas_GetDirEntry(uint16_t n);
 
   * Example:
 
-  * See also: [mas\_GetDirEntryCnt](mas#mas_GetDirEntryCnt.md)
+  * See also: [mas\_GetDirEntryCnt](mas#mas_getdirentrycnt)
 
 ## `mas_GetDirEntryCnt`
   * Include `mas.h`
@@ -225,7 +225,7 @@ uint16_t mas_GetDirEntryCnt(void);
 
   * Example:
 
-  * See also: [mas\_GetDirEntry](mas#mas_GetDirEntry.md)
+  * See also: [mas\_GetDirEntry](mas#mas_getdirentry)
 
 
 ## `mas_GetFilename`
@@ -236,7 +236,7 @@ uint16_t mas_GetDirEntryCnt(void);
 const char *mas_GetFilename(void);
 ```
   * Description:
-> > Returns the current file name. The current filename is updated by [mas\_GetDirEntry](mas#mas_GetDirEntry.md).
+> > Returns the current file name. The current filename is updated by [mas\_GetDirEntry](mas#mas_getdirentry).
 
   * Arguments:
 
@@ -248,7 +248,7 @@ const char *mas_GetFilename(void);
 
   * Example:
 
-  * See also: [mas\_GetDirEntry](mas#mas_GetDirEntry.md)
+  * See also: [mas\_GetDirEntry](mas#mas_getdirentry)
 
 
 ## `mas_GetPath`
@@ -259,7 +259,7 @@ const char *mas_GetFilename(void);
 const char *mas_GetPath(void);
 ```
   * Description:
-> > Returns the current directory. The current directory is modified by [mas\_ChDir](mas#mas_ChDir.md), [mas\_ChDirUp](mas#mas_ChDirUp.md) and [mas\_ChDirRoot](mas#mas_ChDirRoot.md)
+> > Returns the current directory. The current directory is modified by [mas\_ChDir](mas#mas_chdir), [mas\_ChDirUp](mas#mas_chdirup) and [mas\_ChDirRoot](mas#mas_chdirroot)
 
   * Arguments:
 
@@ -271,7 +271,7 @@ const char *mas_GetPath(void);
 
   * Example:
 
-  * See also: [mas\_ChDir](mas#mas_ChDir.md), [mas\_ChDirUp](mas#mas_ChDirUp.md)
+  * See also: [mas\_ChDir](mas#mas_chdir), [mas\_ChDirUp](mas#mas_chdirup)
 
 ## `mas_GetPathFilename`
   * Include `mas.h`
@@ -281,7 +281,7 @@ const char *mas_GetPath(void);
 const char *mas_GetPathFilename(void);
 ```
   * Description:
-> > Returns the current directory together with the current filename. The current directory is modified by [mas\_ChDir](mas#mas_ChDir.md), [mas\_ChDirUp](mas#mas_ChDirUp.md) and [mas\_ChDirRoot](mas#mas_ChDirRoot.md). The current filename is updated by [mas\_GetDirEntry](mas#mas_GetDirEntry.md).
+> > Returns the current directory together with the current filename. The current directory is modified by [mas\_ChDir](mas#mas_chdir), [mas\_ChDirUp](mas#mas_chdirup) and [mas\_ChDirRoot](mas#mas_chdirroot). The current filename is updated by [mas\_GetDirEntry](mas#mas_getdirentry).
 
   * Arguments:
 
@@ -293,9 +293,9 @@ const char *mas_GetPathFilename(void);
 
   * Example:
 
-  * See also: [mas\_ChDir](mas#mas_ChDir.md), [mas\_ChDirUp](mas#mas_ChDirUp.md), [mas\_GetDirEntry](mas#mas_GetDirEntry.md)
+  * See also: [mas\_ChDir](mas#mas_chdir), [mas\_ChDirUp](mas#mas_chdirup), [mas\_GetDirEntry](mas#mas_getdirentry)
 
 # Links
 
-  * [Wiki Start Page](m2tklib.md)
+  * [Wiki Start Page](m2tklib)
   * [Project Home](http://code.google.com/p/m2tklib/)
