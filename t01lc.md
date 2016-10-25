@@ -94,7 +94,7 @@ void loop() {
 
 Result (16x4 LCD, green background):
 
-![http://wiki.m2tklib.googlecode.com/hg/pic/lcd/lc_helloworld.jpg](http://wiki.m2tklib.googlecode.com/hg/pic/lcd/lc_helloworld.jpg)
+![https://github.com/bj0rky/m2tklibwiki/blob/master/lc_helloworld.jpg](https://github.com/bj0rky/m2tklibwiki/blob/master/lc_helloworld.jpg)
 
 
 ## Conclusion
