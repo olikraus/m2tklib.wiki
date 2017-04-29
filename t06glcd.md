@@ -10,7 +10,7 @@ This tutorial will show:
 
 The following picture shows a rectangle combined with a M2tk menu.
 
-![http://wiki.m2tklib.googlecode.com/hg/pic/glcd/glcd_combined_graphics.jpg](http://wiki.m2tklib.googlecode.com/hg/pic/glcd/glcd_combined_graphics.jpg)
+![https://github.com/bj0rky/m2tklibwiki/blob/master/glcd_combined_graphics.jpg](https://github.com/bj0rky/m2tklibwiki/blob/master/glcd_combined_graphics.jpg)
 
 This tutorial will be divided into two parts:
   1. How to combine menus and graphics.
