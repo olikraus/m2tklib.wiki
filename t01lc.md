@@ -75,7 +75,7 @@ Here is the `HelloWorld` example for `LiquidCrystal` library.
 ```
 #include <LiquidCrystal.h>
 #include "M2tk.h"
-#include "m2ghlc.h"
+#include "utility/m2ghlc.h"
 
 LiquidCrystal lcd(12, 11, 5, 4, 3, 2);
 
