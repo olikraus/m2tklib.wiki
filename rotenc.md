@@ -13,7 +13,8 @@ This page is used to document my research and work on incremental rotary encorde
   * The wave forms are identical, except for a phase shift of 90 degree between A and B.
   * The shift of the phase between A and B is used to detect the direction of the rotation (CW and CCW)
 
-![http://wiki.m2tklib.googlecode.com/hg/pic/rot_enc_process.png](http://wiki.m2tklib.googlecode.com/hg/pic/rot_enc_process.png)
+![https://raw.githubusercontent.com/wiki/olikraus/m2tklib/pic/rot_enc_process.png](https://raw.githubusercontent.com/wiki/olikraus/m2tklib/pic/rot_enc_process.png)
+
 
 ## Processing
 
@@ -41,7 +42,7 @@ State encoding:
   * Bit 3: Illegal/Unknown flag
   * Bits 1 and 0: Logical level for A and B
 
-![http://wiki.m2tklib.googlecode.com/hg/pic/rot_enc_fsm.png](http://wiki.m2tklib.googlecode.com/hg/pic/rot_enc_fsm.png)
+![https://raw.githubusercontent.com/wiki/olikraus/m2tklib/pic/rot_enc_fsm.png](https://raw.githubusercontent.com/wiki/olikraus/m2tklib/pic/rot_enc_fsm.png)
 
 ## State Machine Implementation
 
@@ -155,6 +156,9 @@ uint8_t next_state_fn(uint8_t state, uint8_t in)
 This is an update version of the state machine: If the direction changes, the machine will go through the unknown state. It makes the state machine more robust against spikes from the encoder.
 
 ![http://wiki.m2tklib.googlecode.com/hg/pic/rot_enc_fsm_v2.png](http://wiki.m2tklib.googlecode.com/hg/pic/rot_enc_fsm_v2.png)
+
+![https://raw.githubusercontent.com/wiki/olikraus/m2tklib/pic/rot_enc_fsm_v2.png](https://raw.githubusercontent.com/wiki/olikraus/m2tklib/pic/rot_enc_fsm_v2.png)
+
 
 This will lead to a different next state table:
 ```
